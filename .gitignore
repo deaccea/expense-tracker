@@ -1,0 +1,14 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+
+# Файл с данными (решать тебе, включать его или нет. Я оставлю, чтобы гитом отслеживался expenses.json)
+# expenses.json
+
+# IDE
+.vscode/
+.idea/
+
+# ОС
+.DS_Store
+Thumbs.db
